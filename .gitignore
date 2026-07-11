@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+.venv/
+ENV/
+
+# Python Cache & Metadata
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Trained Weights & Datasets (Avoid GitHub File Size Limits)
+model/cnn_model.h5
+dataset/
+
+# Local Logs & Diagnostic Outputs
+prediction_history.csv
+temp_inference_image.jpg
+plant_diagnostic_report.pdf
+
+# Streamlit User Settings (Exclude secrets, include theme settings)
+.streamlit/*
+!.streamlit/config.toml

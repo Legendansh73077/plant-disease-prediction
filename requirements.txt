@@ -1,0 +1,14 @@
+tensorflow>=2.10.0
+keras
+opencv-python-headless
+numpy
+pandas
+matplotlib
+scikit-learn
+streamlit
+Pillow
+joblib
+plotly
+seaborn
+reportlab
+grad-cam
