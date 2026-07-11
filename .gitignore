@@ -12,7 +12,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Trained Weights & Datasets (Avoid GitHub File Size Limits)
-model/cnn_model.h5
 dataset/
 
 # Local Logs & Diagnostic Outputs

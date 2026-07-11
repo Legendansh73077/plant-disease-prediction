@@ -24,9 +24,9 @@
         "support": 2.0
     },
     "Background___non_leaf": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1-score": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
         "support": 2.0
     },
     "Blueberry___healthy": {
@@ -198,9 +198,9 @@
         "support": 2.0
     },
     "Tomato___Target_Spot": {
-        "precision": 0.027777777777777776,
-        "recall": 1.0,
-        "f1-score": 0.05405405405405406,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
         "support": 2.0
     },
     "Tomato___YellowLeafCurlVirus": {
@@ -210,22 +210,22 @@
         "support": 2.0
     },
     "Tomato___healthy": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1-score": 0.0,
+        "precision": 0.02857142857142857,
+        "recall": 1.0,
+        "f1-score": 0.05555555555555555,
         "support": 2.0
     },
-    "accuracy": 0.027777777777777776,
+    "accuracy": 0.05555555555555555,
     "macro avg": {
-        "precision": 0.0007716049382716049,
-        "recall": 0.027777777777777776,
-        "f1-score": 0.0015015015015015015,
+        "precision": 0.028571428571428567,
+        "recall": 0.05555555555555555,
+        "f1-score": 0.02932098765432099,
         "support": 72.0
     },
     "weighted avg": {
-        "precision": 0.0007716049382716049,
-        "recall": 0.027777777777777776,
-        "f1-score": 0.0015015015015015015,
+        "precision": 0.028571428571428567,
+        "recall": 0.05555555555555555,
+        "f1-score": 0.02932098765432099,
         "support": 72.0
     }
 }

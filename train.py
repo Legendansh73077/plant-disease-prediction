@@ -8,7 +8,7 @@ import seaborn as sns
 import cv2
 import tensorflow as tf
 from tensorflow.keras.models import Sequential
-from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense, Dropout, BatchNormalization, Input
+from tensorflow.keras.layers import Conv2D, MaxPooling2D, GlobalAveragePooling2D, Dense, Dropout, BatchNormalization, Input
 from tensorflow.keras.callbacks import EarlyStopping, ModelCheckpoint, ReduceLROnPlateau
 from sklearn.metrics import classification_report, confusion_matrix, precision_recall_fscore_support
 from sklearn.preprocessing import LabelBinarizer
@@ -147,11 +147,11 @@ def build_model(num_classes: int) -> Sequential:
         MaxPooling2D((2, 2)),
         Dropout(0.3),
         
-        # Flatten and Dense
-        Flatten(),
-        Dense(512, activation='relu'),
-        Dropout(0.5),
-        Dense(256, activation='relu'),
+        # Global Average Pooling instead of Flatten (Reduces model size from 196MB to ~1.5MB)
+        GlobalAveragePooling2D(),
+        
+        # Dense layers
+        Dense(128, activation='relu'),
         Dropout(0.3),
         Dense(num_classes, activation='softmax')
     ])
